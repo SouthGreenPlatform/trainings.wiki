@@ -1,3 +1,4 @@
 Welcome to the trainings wiki!
 
-* NGS analysis (galaxy & linux)
+* **Atelier "Bioinformatique et analyse de données NGS"** - Ouagadougou (Burkina Faso), 14-18 Novembre 2016 
+[[plus|Solutions TP Analyse de données NGS ]]
